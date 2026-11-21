@@ -17,6 +17,7 @@
 | 날씨 지역 — IP 로 22개 도시 중 하나 짐작, 저장 안 함, 날씨 업체에 이용자 정보 안 감 | `server/src/weather/geoip.ts` · `places.ts` · `kma.ts`(기상청) · `met.ts`(대신), 클라 `app/src/net/weather.ts`(고른 지역은 기기에 `jonber.place`) |
 | 오락실 전적 — 마지막 판 뒤 90일, 기기 표식의 해시에 묶음, 다른 이용자에게 공개 | `server/src/arcade/records.ts` 의 `KEEP_DAYS`, `PlazaRoom` 의 `device`(=`blockKey`) |
 | 명예의 전당 — 게임마다 위 10, 이름 8글자, 기기 표식의 해시와 묶어 이름표에 👑·🏆(2026-11-05~, 해시는 밖에 안 나감) | `server/src/arcade/ranks.ts` 의 `TOP`·`badgeOf` |
+| 미술관 그림 좋아요·싫어요·댓글 — 이름 없이 공개, 댓글 80글자, 지울 때까지, 기기 표식 해시 + 제재 열쇠 | `server/src/museum/notes.ts` 의 `MAX_LEN` · `HIDE_AT`, `PlazaRoom` 의 `onArt*` |
 | 만 19세 이상 · 규칙 동의 | `app/src/ui/Rules.tsx` (규칙 문구를 고치면 `RULES_VERSION` 을 올린다) |
 
 약관·방침을 크게 바꾸면 `Rules.tsx` 의 `RULES_VERSION` 을 올려 다시 동의받는다(약관 제10조).
